@@ -150,8 +150,8 @@ python3 grpo_align.py
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/yourusername/qwen-fine-tune.git
-   cd qwen-fine-tune
+   git clone https://codingstark-dev/qwen2.5-vl-apple-silicon.git
+   cd qwen2.5-vl-apple-silicon
    ```
 
 2. **Install Core Requirements**:

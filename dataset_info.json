@@ -1,0 +1,20 @@
+{
+  "video_sft_dataset": {
+    "file_name": "video_sft_dataset.json",
+    "file_sha256": null,
+    "columns": {
+      "prompt": "conversations",
+      "videos": "videos"
+    },
+    "formatting": "sharegpt"
+  },
+  "video_grpo_dataset": {
+    "file_name": "video_grpo_dataset.json",
+    "file_sha256": null,
+    "columns": {
+      "prompt": "conversations",
+      "videos": "videos"
+    },
+    "formatting": "sharegpt"
+  }
+}
